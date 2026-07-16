@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">muscleBook</string>
+    <string name="nav_log">Log</string>
+    <string name="nav_history">History</string>
+    <string name="nav_charts">Charts</string>
+    <string name="nav_music">Music</string>
+
+    <string name="log_title">Log a workout</string>
+    <string name="hint_duration">Duration (minutes)</string>
+    <string name="hint_calories">Calories burned</string>
+    <string name="hint_note">Note (optional)</string>
+    <string name="save_workout">Save workout</string>
+    <string name="saved">Workout saved 💪</string>
+    <string name="err_duration">Enter a valid duration</string>
+    <string name="today_summary">Today: %1$d workouts · %2$d min · %3$d kcal</string>
+    <string name="streak">🔥 %1$d-day streak</string>
+    <string name="goal_progress">Weekly goal: %1$d / %2$d min</string>
+    <string name="tap_to_edit_goal">Tap to change goal</string>
+    <string name="edit_goal">Weekly goal (minutes)</string>
+    <string name="quick_log">Quick log (tap a template, long-press to delete)</string>
+    <string name="save_template">☆ Save as template</string>
+    <string name="template_name_hint">Template name</string>
+    <string name="delete_template">Delete template?</string>
+    <string name="save">Save</string>
+
+    <string name="history_title">Workout history</string>
+    <string name="empty_history">No workouts yet.\nLog your first one!</string>
+    <string name="item_stats">%1$d min · %2$d kcal</string>
+    <string name="delete_title">Delete workout?</string>
+    <string name="delete_msg">This can\'t be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_done">Exported ✓</string>
+    <string name="export_failed">Export failed</string>
+    <string name="nothing_to_export">Nothing to export yet</string>
+
+    <string name="charts_title">Progress</string>
+    <string name="range_7d">7 days</string>
+    <string name="range_30d">30 days</string>
+    <string name="range_summary">Last %1$d days: %2$d workouts · %3$d min · %4$d kcal</string>
+    <string name="records">🏆 Longest: %1$d min · Best day: %2$d kcal · Streak: %3$d days</string>
+    <string name="calories_per_day">Calories per day</string>
+    <string name="minutes_per_day">Active minutes per day</string>
+    <string name="calories">Calories</string>
+    <string name="minutes">Minutes</string>
+
+    <string name="music_title">Workout music</string>
+    <string name="music_perm_msg">muscleBook needs permission to read audio files on your device to play your music.</string>
+    <string name="music_grant">Allow access</string>
+    <string name="no_songs">No music files found on this device</string>
+    <string name="nothing_playing">Nothing playing</string>
+    <string name="play_pause">Play / pause</string>
+    <string name="next">Next</string>
+    <string name="prev">Previous</string>
+
+    <string name="widget_stats">%1$d workouts · %2$d min · %3$d kcal</string>
+
+    <string-array name="workout_types">
+        <item>Running</item>
+        <item>Walking</item>
+        <item>Cycling</item>
+        <item>Strength</item>
+        <item>Yoga</item>
+        <item>Swimming</item>
+        <item>HIIT</item>
+        <item>Other</item>
+    </string-array>
+</resources>
